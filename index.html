@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waleed Anis | Data Analyst and ML Portfolio</title>
+<meta name="description" content="Portfolio of Waleed Anis, a Software Engineering graduate from Karachi working in data analysis and machine learning: banknote recognition CNN, fruit freshness detection with YOLOv8, and a retail sales dashboard.">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0D2230;background:#EEF2F1}
+a{color:#0B6E5C}
+a:hover{color:#084F42}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:4px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid #0B6E5C;box-sizing:border-box}
+.btn-solid{background:#0B6E5C;color:#FFFFFF}
+.btn-solid:hover{background:#084F42;color:#FFFFFF}
+.btn-line{background:transparent;color:#0B6E5C}
+.btn-line:hover{background:#D5E8E3;color:#084F42}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.spec{display:flex;flex-wrap:wrap;gap:4px 16px;padding:12px 0;border-top:1px solid #D3DCDD;font-size:15px;line-height:1.5}
+.spec-k{flex:0 0 150px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4A5D69;padding-top:3px}
+.spec-v{flex:1 1 180px;min-width:0}
+.pill{padding:8px 12px;border:1px solid #BFCCCF;background:#FFFFFF;font-size:14px;border-radius:3px}
+.pill-med{background:#EEF2F1}
+.pill-bad{background:#34495A;border-color:#34495A;color:#FFFFFF}
+.chip{display:inline-block;padding:4px 10px;border:1px solid #BFCCCF;font-size:13px;border-radius:3px;background:#FFFFFF}
+.todo{background:#FBEFC2;padding:1px 6px;border-radius:2px}
+.nav-a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-size:15px;font-weight:500;color:#0D2230;text-decoration:none}
+.nav-a:hover{color:#0B6E5C}
+.bar-track{height:8px;background:#2C4655;border-radius:2px;overflow:hidden}
+.bar-fill{height:100%;background:#7FD6BF}
+.bar-track-l{height:8px;background:#D3DCDD;border-radius:2px;overflow:hidden}
+.bar-fill-l{height:100%;background:#0B6E5C}
+.btn-mint{background:#7FD6BF;color:#0D2230;border-color:#7FD6BF}
+.btn-mint:hover{background:#A5E6D4;color:#0D2230;border-color:#A5E6D4}
+.btn-ghost{background:transparent;color:#EEF2F1;border-color:#5C7888}
+.btn-ghost:hover{background:#1B3445;color:#FFFFFF}
+.link-d{color:#7FD6BF}
+.link-d:hover{color:#A5E6D4}
+.spec-d{border-top-color:#2C4655}
+.spec-k-d{color:#A9BDC6}
+</style>
+
+</head>
+<body>
+
+
+<div style="background:#EEF2F1;color:#0D2230">
+
+<div style="background-image:radial-gradient(#C4D0D2 1px,transparent 1px);background-size:24px 24px;background-color:#EEF2F1">
+<!-- Nav -->
+<div style="max-width:1200px;margin:0 auto;padding:12px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px">
+<div style="display:flex;align-items:center;gap:10px"><div class="mono" style="width:36px;height:36px;background:#0D2230;color:#7FD6BF;display:flex;align-items:center;justify-content:center;font-weight:500;font-size:14px;border-radius:4px">WA</div><div style="font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:20px">Waleed Anis</div></div>
+<nav style="display:flex;flex-wrap:wrap;gap:4px">
+<a class="nav-a" href="#projects">Projects</a>
+<a class="nav-a" href="#learning">Learning</a>
+<a class="nav-a" href="#skills">Skills</a>
+<a class="btn btn-solid" href="#contact" style="min-height:40px;margin-left:8px">Contact</a>
+</nav>
+</div>
+
+<!-- Hero -->
+<div style="max-width:1200px;margin:0 auto;padding:56px 40px 88px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<div style="display:inline-flex;align-items:center;gap:8px;align-self:flex-start;padding:6px 14px;border:1px solid #BFCCCF;background:#FFFFFF;border-radius:999px;font-size:14px;font-weight:500"><span style="width:8px;height:8px;border-radius:50%;background:#0B6E5C;display:inline-block"></span>Open to entry-level roles</div>
+<div class="mono" style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#0B6E5C">Data analysis · Machine learning · Karachi, Pakistan</div>
+<h1 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:clamp(48px,8vw,92px);line-height:1;letter-spacing:-.02em">Waleed Anis</h1>
+<p style="margin:0;font-size:20px;line-height:1.55;max-width:560px;color:#2B4252">I turn raw data into dashboards and build computer-vision models that read images. Software Engineering graduate, open to entry-level Data Analyst and AI/ML roles.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-solid" href="#projects">View projects</a>
+<a class="btn btn-line" href="https://www.linkedin.com/in/waleed-anis-4b5b48247/">LinkedIn</a>
+<a class="btn btn-line" href="https://github.com/waleed-anis">GitHub</a>
+</div>
+<div class="mono" style="font-size:13px;color:#4A5D69">Bachelor of Software Engineering · Ilma University, Karachi · 2025</div>
+</div>
+
+<div style="flex:1 1 360px;min-width:0;background:#0D2230;color:#EEF2F1;padding:32px;box-sizing:border-box;border-radius:4px;display:flex;flex-direction:column;gap:4px">
+<div class="mono" style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#A9BDC6;padding-bottom:12px">Model results · bars show 0 to 100%</div>
+<div style="border-top:1px solid #2C4655;padding:18px 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px">
+<div style="font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:52px;line-height:1;color:#7FD6BF;min-width:150px">99.75%</div>
+<div style="flex:1 1 140px;min-width:0;font-size:15px;line-height:1.45"><strong style="font-weight:600">Banknote CNN</strong><br><span style="color:#A9BDC6">Validation accuracy, 8 classes, 802 images</span></div>
+<div style="flex:1 1 100%;padding-top:10px"><div class="bar-track"><div class="bar-fill" style="width:99.75%"></div></div></div>
+</div>
+<div style="border-top:1px solid #2C4655;padding:18px 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px">
+<div style="font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:52px;line-height:1;color:#7FD6BF;min-width:150px">83%</div>
+<div style="flex:1 1 140px;min-width:0;font-size:15px;line-height:1.45"><strong style="font-weight:600">Banknote CNN</strong><br><span style="color:#A9BDC6">Real-world test</span></div>
+<div style="flex:1 1 100%;padding-top:10px"><div class="bar-track"><div class="bar-fill" style="width:83%"></div></div></div>
+</div>
+<div style="border-top:1px solid #2C4655;padding:18px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px">
+<div style="font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:52px;line-height:1;color:#7FD6BF;min-width:150px">86%</div>
+<div style="flex:1 1 140px;min-width:0;font-size:15px;line-height:1.45"><strong style="font-weight:600">Fruit freshness, YOLOv8</strong><br><span style="color:#A9BDC6">13 classes, 92,000+ images</span></div>
+<div style="flex:1 1 100%;padding-top:10px"><div class="bar-track"><div class="bar-fill" style="width:86%"></div></div></div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Projects -->
+<div id="projects" style="background:#FFFFFF;border-top:1px solid #CBD6D8;border-bottom:1px solid #CBD6D8">
+<div style="max-width:1200px;margin:0 auto;padding:80px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px;background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:10px">
+<h2 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.01em">Projects</h2>
+<p style="margin:0;font-size:17px;line-height:1.5;color:#2B4252;max-width:600px">Computer vision and data analysis work. Every project links to its code, and the vision projects link to a demo video.</p>
+</div>
+
+<!-- Banknote -->
+<div style="background:#EEF2F1;border:1px solid #CBD6D8;border-radius:4px;padding:40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<div class="mono" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#0B6E5C">Computer vision · TensorFlow / Keras</div>
+<h3 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:30px;line-height:1.15">Pakistani Banknote Recognition</h3>
+<p style="margin:0;font-size:16px;line-height:1.6;color:#2B4252">A convolutional neural network that reads a photo and returns the Pakistani banknote denomination, or flags the image as not a currency. It was trained on 4,014 images across 8 classes. Training data was balanced to 700 images per class with rotation, zoom and brightness changes, and accuracy was measured on the original, un-augmented validation images.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="chip">Python</span><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">CNN</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;padding-top:8px">
+<a class="btn btn-solid" href="https://github.com/waleed-anis/Pakistani-Banknote-Recognition-App">Code on GitHub</a>
+<a class="btn btn-line" href="https://lnkd.in/p/dpR__Y4c">Watch demo</a>
+</div>
+</div>
+<div style="flex:1 1 360px;min-width:0">
+<div class="spec"><div class="spec-k">Task</div><div class="spec-v">Image classification: 10, 20, 50, 100, 500, 1000 and 5000 rupee notes, plus "not a currency"</div></div>
+<div class="spec"><div class="spec-k">Validation</div><div class="spec-v"><strong>99.75%</strong> accuracy on 802 original images<div class="bar-track-l" style="margin-top:8px"><div class="bar-fill-l" style="width:99.75%"></div></div></div></div>
+<div class="spec"><div class="spec-k">Real-world test</div><div class="spec-v"><strong>83%</strong> accuracy<div class="bar-track-l" style="margin-top:8px"><div class="bar-fill-l" style="width:83%"></div></div></div></div>
+<div class="spec"><div class="spec-k">Model</div><div class="spec-v">Custom CNN, 4 convolution blocks (32 to 256 filters), 458,184 parameters, about 5.6 MB</div></div>
+<div class="spec"><div class="spec-k">Stack</div><div class="spec-v">Python, TensorFlow, Keras</div></div>
+</div>
+</div>
+
+<!-- Fruit -->
+<div style="background:#EEF2F1;border:1px solid #CBD6D8;border-radius:4px;padding:40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<div class="mono" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#0B6E5C">Object detection · YOLOv8 · OpenCV</div>
+<h3 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:30px;line-height:1.15">Fruit Freshness Detection</h3>
+<p style="margin:0;font-size:16px;line-height:1.6;color:#2B4252">Detects fruit in real time and reports whether it is fresh, medium fresh or rotten. A YOLOv8 model trained on more than 92,000 images covers four fruits at three freshness levels, plus a class for objects that are not fruit. OpenCV handles the video input.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="chip">Python</span><span class="chip">YOLOv8</span><span class="chip">OpenCV</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;padding-top:8px">
+<a class="btn btn-solid" href="https://github.com/waleed-anis/Fruit-Freshness-Detection">Code on GitHub</a>
+<a class="btn btn-line" href="https://lnkd.in/p/dfqXmZT3">Watch demo</a>
+</div>
+</div>
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div class="mono" style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4A5D69">Fresh</div>
+<div class="pill">Apple</div><div class="pill">Guava</div><div class="pill">Orange</div><div class="pill">Pear</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<div class="mono" style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4A5D69">Medium</div>
+<div class="pill pill-med">Apple</div><div class="pill pill-med">Guava</div><div class="pill pill-med">Orange</div><div class="pill pill-med">Pear</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<div class="mono" style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4A5D69">Rotten</div>
+<div class="pill pill-bad">Apple</div><div class="pill pill-bad">Guava</div><div class="pill pill-bad">Orange</div><div class="pill pill-bad">Pear</div>
+</div>
+</div>
+<div class="pill" style="text-align:center">Non-fruit (13th class)</div>
+<div>
+<div class="spec"><div class="spec-k">Dataset</div><div class="spec-v">92,000+ images, 13 classes</div></div>
+<div class="spec"><div class="spec-k">Accuracy</div><div class="spec-v"><strong>86%</strong></div></div>
+<div class="spec"><div class="spec-k">Stack</div><div class="spec-v">Python, YOLOv8, OpenCV</div></div>
+</div>
+</div>
+</div>
+
+<!-- Dashboard -->
+<div style="background:#EEF2F1;border:1px solid #CBD6D8;border-radius:4px;padding:40px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<div class="mono" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#0B6E5C">Data analysis · Dashboard</div>
+<h3 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:30px;line-height:1.15">Retail Sales Dashboard</h3>
+<p style="margin:0;font-size:16px;line-height:1.6;color:#2B4252">An interactive dashboard of sales across three branches and three cities, with filters for branch, city and date. Charts cover sales over time, top-selling products, customer type and payment method, branch performance and branch rating.</p>
+</div>
+<div style="flex:1 1 360px;min-width:0">
+<div class="spec"><div class="spec-k">Total sales</div><div class="spec-v"><strong style="font-family:'Space Grotesk',Inter,sans-serif;font-size:32px;line-height:1.1">322,966</strong></div></div>
+<div class="spec"><div class="spec-k">Scope</div><div class="spec-v">Branches A, B and C in Mandalay, Naypyitaw and Yangon</div></div>
+<div class="spec"><div class="spec-k">Filters</div><div class="spec-v">Branch, city and date range</div></div>
+<div class="spec"><div class="spec-k">Charts</div><div class="spec-v">Sales by branch and city, top products, product preference by customer type, sales over time, payment method, branch performance, branch rating</div></div>
+</div>
+</div>
+<img src="sales-dashboard.png" alt="Sales analysis dashboard showing total sales of 322,966 with charts for branches, top products, payment methods and branch ratings" style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #CBD6D8">
+</div>
+</div>
+</div>
+
+<!-- Learning -->
+<div id="learning" style="max-width:1200px;margin:0 auto;padding:80px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px">
+<h2 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.01em">Learning in public</h2>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 440px;min-width:0;background:#FFFFFF;border:1px solid #CBD6D8;border-radius:4px;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px">
+<h3 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:22px">Python and Data Analysis Journey</h3>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#2B4252">From Python basics to cleaning messy retail, orders and employee datasets, querying with SQL on PostgreSQL, and building Power BI reports.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">SQL</span><span class="chip">Power BI</span></div>
+<a href="https://github.com/waleed-anis/Python-Data-Analysis-Journey" style="font-weight:600;font-size:15px">View repository</a>
+</div>
+<div style="flex:1 1 440px;min-width:0;background:#FFFFFF;border:1px solid #CBD6D8;border-radius:4px;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px">
+<h3 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:22px">ML, DL and NLP Practice</h3>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#2B4252">Hands-on notebooks for machine learning, deep learning and natural language processing.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="chip">scikit-learn</span><span class="chip">TensorFlow</span><span class="chip">NLP</span></div>
+<a href="https://github.com/waleed-anis/ML-DL-NLP-Practice" style="font-weight:600;font-size:15px">View repository</a>
+</div>
+</div>
+</div>
+
+<!-- Skills and education -->
+<div id="skills" style="background:#FFFFFF;border-top:1px solid #CBD6D8;border-bottom:1px solid #CBD6D8">
+<div style="max-width:1200px;margin:0 auto;padding:80px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:56px;background:#FFFFFF">
+<div style="flex:2 1 520px;min-width:0;display:flex;flex-direction:column;gap:28px">
+<h2 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.01em">Skills</h2>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div class="mono" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#4A5D69">Data analysis</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="chip">Python (Pandas, NumPy, Matplotlib)</span><span class="chip">SQL</span><span class="chip">Power BI (DAX)</span><span class="chip">Excel (Power Query, Pivot)</span></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div class="mono" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#4A5D69">Machine learning and vision</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="chip">Scikit-learn</span><span class="chip">TensorFlow / Keras</span><span class="chip">CNN and ANN</span><span class="chip">OpenCV</span><span class="chip">YOLO</span></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div class="mono" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#4A5D69">Tools</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="chip">Streamlit</span><span class="chip">Git and GitHub</span><span class="chip">Jupyter</span></div>
+</div>
+</div>
+<div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:28px">
+<h2 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.01em">Education</h2>
+<div>
+<div class="spec"><div class="spec-k" style="flex-basis:80px">2021 to 2025</div><div class="spec-v"><strong>Bachelor of Software Engineering</strong><br>Ilma University, Karachi</div></div>
+<div class="spec"><div class="spec-k" style="flex-basis:80px">Certificate</div><div class="spec-v">IBM, Data Analysis with Python</div></div>
+<div class="spec"><div class="spec-k" style="flex-basis:80px">Certificate</div><div class="spec-v">HP LIFE, Presenting Data</div></div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Contact -->
+<div id="contact" style="background:#0D2230;color:#EEF2F1">
+<div style="max-width:1200px;margin:0 auto;padding:80px 40px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start;background:#0D2230">
+<div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.01em">Get in touch</h2>
+<p style="margin:0;font-size:18px;line-height:1.55;max-width:480px;color:#A9BDC6">Looking for an entry-level Data Analyst or AI/ML role. Send a message, or look through the code first.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;padding-top:8px">
+<a class="btn btn-mint" href="https://www.linkedin.com/in/waleed-anis-4b5b48247/">Message on LinkedIn</a>
+<a class="btn btn-ghost" href="https://github.com/waleed-anis">GitHub</a>
+</div>
+</div>
+<div style="flex:1 1 360px;min-width:0">
+<div class="spec spec-d"><div class="spec-k spec-k-d">Email</div><div class="spec-v" style="word-break:break-all"><a class="link-d" href="mailto:waleedkhan6000@gmail.com">waleedkhan6000@gmail.com</a></div></div>
+<div class="spec spec-d"><div class="spec-k spec-k-d">LinkedIn</div><div class="spec-v" style="word-break:break-all"><a class="link-d" href="https://www.linkedin.com/in/waleed-anis-4b5b48247/">Waleed Anis on LinkedIn</a></div></div>
+<div class="spec spec-d"><div class="spec-k spec-k-d">GitHub</div><div class="spec-v"><a class="link-d" href="https://github.com/waleed-anis">github.com/waleed-anis</a></div></div>
+<div class="spec spec-d"><div class="spec-k spec-k-d">Location</div><div class="spec-v">Karachi, Pakistan</div></div>
+</div>
+</div>
+
+<div style="max-width:1200px;margin:0 auto;padding:0 40px 40px;box-sizing:border-box;font-size:13px;color:#A9BDC6">© 2026 Waleed Anis</div>
+</div>
+
+</div>
+
+</body>
+</html>
